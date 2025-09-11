@@ -368,8 +368,6 @@ aside:not(:has(:checked))
   height: 110vh;
 }
 
-
-/* From Uiverse.io by adarshpatel111 */ 
 .holographic-stack {
   margin-top: 20px;
   display: flex;
@@ -554,5 +552,6 @@ aside:not(:has(:checked))
 .holographic-icon:hover::before {
   opacity: 0.5;
 }
+
 
 
